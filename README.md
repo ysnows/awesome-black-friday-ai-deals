@@ -60,6 +60,7 @@
 | Tool | What it does | Deal | Code | Ends |
 |---|---|---|---|---|
 | [BlogToPin](https://blogtopin.com) | AI tool that designs, writes and schedules Pinterest pins for your blog or store. | 40% off every annual plan ([source](https://blogtopin.com/black-friday)) | `BF40` | 2026-12-01 |
+| [Draw3D](https://draw3d.online) | Web-based AI 2D & 3D studio that turns labeled region boxes, rough sketches, and 3D blockouts into photorealistic renders and video. | 30% off all plans ([source](https://draw3d.online/pricing)) | `CYBER30` | 2026-12-01 |
 | [MotionShine](https://motionshine.com/) | Mac screen recorder with auto zoom, smooth cursor, backgrounds and captions. | 50% off every paid plan ([source](https://motionshine.com/)) | `BF50` | 2026-12-05 |
 | [Nuelink](https://nuelink.com/) | Social media scheduler for managing and publishing posts across multiple platforms. | 6 months free on yearly plans ([source](https://nuelink.com/black-friday)) | `BFCM26` | 2026-11-30 |
 | [Rindraw](https://rindraw.com) | Drawing, painting and animation app for iPad, iPhone and Mac with editable strokes. | 50% off on the App Store, $6.49 (starts Nov 27) ([source](https://rindraw.com/black-friday-2026/)) | No code needed | 2026-12-01 |
