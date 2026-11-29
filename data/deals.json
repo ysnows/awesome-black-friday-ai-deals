@@ -706,5 +706,17 @@
     "source_url": "https://getyoutubetranscript.com/pricing",
     "verified_on": "2026-11-15",
     "lifetime": true
+  },
+  {
+    "name": "LumozAI",
+    "url": "https://lumozai.com/pricing",
+    "category": "AI tools",
+    "description": "Pay-as-you-go API, MCP server, and Web Studio for 78+ image, video, audio, vision, and language models on one balance.",
+    "deal": "Up to +40% bonus credits on top-ups (+15% to +40%, max $100 bonus, auto-applied)",
+    "code": null,
+    "ends": "2026-12-03",
+    "source_url": "https://lumozai.com/pricing",
+    "verified_on": "2026-11-29",
+    "lifetime": false
   }
 ]
